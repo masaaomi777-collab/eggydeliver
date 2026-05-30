@@ -1,0 +1,6 @@
+{
+  "name": "蛋仔外卖之王",
+  "description": "City外卖员职业：3D横屏特技送外卖街机游戏，支持连续跑单、氮气加速、空翻特技、立体QTE弹射机关与完美刹车交付。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
